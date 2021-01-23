@@ -1,9 +1,7 @@
 Links in this page represent jumps from one menu to the next.
 
 # Title Sequence:
-> Screen 0 to 0.9
-* Created with MS Visual Studio (quick - 3 sec. at most)
-* Using the Simple Fast Media Library (SFML) (quick - 3 sec at most)
+> Screen 0
 * NerdSquad Games Presents: (quick - 3 sec. at most)
 
 # Title:
