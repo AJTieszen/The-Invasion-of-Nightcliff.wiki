@@ -1,6 +1,6 @@
 Welcome to the wiki!! This serves as both a planning doc and a guide for newcomers
 
-## Contents:
+# Contents:
 * [Inspirations](#Inspirations)
 * [Protagonists](#Protagonists)
 * [Combat](#Combat)
