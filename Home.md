@@ -4,7 +4,7 @@ Welcome to the wiki!! This serves as both a planning doc and a guide for newcome
 * [Inspirations](#Inspirations)
 * [Protagonists](#Protagonists)
 * [Combat](#Combat)
-* [Planning](#Planning Docs)
+* [Planning](#Planning-Docs)
 
 # Inspirations:
 If you like my game, I would highly recommend that you check out these other games. They served as the major inspirations for my own project:
