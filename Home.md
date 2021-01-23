@@ -1,4 +1,4 @@
-Welcome to the The-Invasion-of-Nightcliff-RPG- wiki!
+Welcome to the The-Invasion-of-Nightcliff-RPG- wiki! This serves as both a guide for newcomers and a planning document.
 
 # Inspirations:
 If you like my game, I would highly recommend that you check out these other games:
