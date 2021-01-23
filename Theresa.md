@@ -21,4 +21,4 @@
 # Character:
 * Andrew's Girlfriend
 * Intelligent, Caring, EXTREMELY Shy
-* ELF, Neutral Good
+* Elf, Neutral Good
