@@ -1,4 +1,4 @@
-![Andrew - "Idle" Sprite](https://github.com/AJTieszen/The-Invasion-of-Nightcliff/blob/master/Wiki%20Images/Theresa.png)
+![Theresa - "Idle" Sprite](https://github.com/AJTieszen/The-Invasion-of-Nightcliff/blob/master/Wiki%20Images/Theresa.png)
 
 # Combat:
 ## Elemental Affinities:
