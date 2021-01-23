@@ -29,7 +29,7 @@ Each "element" is strong against the one directly below it and weak against the 
 # Defensive/Passive Moves
 These moves deal no direct attack damage but may cause status effects.
 
-#Status Effects
+# Status Effects
 * Drown - lingering effect after a [water](#Water)-based attack is used on a [fire](#Fire) enemy.
 * Burn - lingering effect after a [fire](#Fire)-based attack is used on a [wind](#Wind) enemy.
 * Windchill - lingering effect after a [wind](#Wind)-based attack is used on a [chaos](#Chaos) enemy.
