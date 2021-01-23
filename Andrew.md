@@ -1,3 +1,5 @@
+![Andrew - "Idle" Sprite](https://github.com/AJTieszen/The-Invasion-of-Nightcliff/blob/master/Wiki%20Images/Andrew.png)
+
 # Combat:
 ## Elemental Affinities:
 * Primary: [physical](Combat-System#Physical)
